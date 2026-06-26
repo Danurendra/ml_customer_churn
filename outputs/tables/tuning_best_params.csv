@@ -1,0 +1,4 @@
+model_id,category,best_score_cv_f1,best_params
+Model 7,Konvensional - Logistic Regression,0.483430964866354,"{""model__solver"": ""lbfgs"", ""model__C"": 5, ""feature_selection__k"": 20}"
+Model 8,Bagging - Random Forest,0.6637406236439154,"{""model__n_estimators"": 80, ""model__min_samples_split"": 10, ""model__min_samples_leaf"": 4, ""model__max_depth"": 14, ""feature_selection__k"": 10}"
+Model 9,Voting - LR + Decision Tree + GaussianNB,0.6031751949681121,"{""model__lr__C"": 10, ""model__dt__min_samples_leaf"": 2, ""model__dt__max_depth"": 3, ""feature_selection__k"": 20}"
